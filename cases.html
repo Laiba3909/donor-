@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verified Cases | Care & Share</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>Care & Share</span>
+            </div>
+            <div class="loader-spinner"></div>
+            <p>Loading trusted donation platform...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Care & Share</span>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cases.html" class="active">Verified Cases</a></li>
+                    <li><a href="donate.html" class="donate-btn">Donate Now</a></li>
+                    <li><a href="dashboard.html" class="dashboard-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Cases Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Verified Cases</h1>
+                <p>Browse through our carefully verified cases that need your support. Each case has undergone rigorous verification.</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <i class="fas fa-check-circle"></i>
+                        <span>856+ Verified Cases</span>
+                    </div>
+                    <div class="hero-stat">
+                        <i class="fas fa-hand-holding-heart"></i>
+                        <span>12,540+ Lives Impacted</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cases Section -->
+    <section class="cases-section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="cases-filters">
+                <div class="filter-header">
+                    <h2>Find Cases That Matter to You</h2>
+                    <p>Filter by category to find cases matching your interests</p>
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">All Cases</button>
+                    <button class="filter-btn" data-filter="medical">
+                        <i class="fas fa-heartbeat"></i> Medical
+                    </button>
+                    <button class="filter-btn" data-filter="education">
+                        <i class="fas fa-graduation-cap"></i> Education
+                    </button>
+                    <button class="filter-btn" data-filter="emergency">
+                        <i class="fas fa-first-aid"></i> Emergency
+                    </button>
+                    <button class="filter-btn" data-filter="livelihood">
+                        <i class="fas fa-briefcase"></i> Livelihood
+                    </button>
+                    <button class="filter-btn" data-filter="children">
+                        <i class="fas fa-child"></i> Children
+                    </button>
+                </div>
+                
+                <div class="filter-options">
+                    <div class="sort-options">
+                        <label for="sortBy">Sort by:</label>
+                        <select id="sortBy">
+                            <option value="newest">Newest First</option>
+                            <option value="urgent">Most Urgent</option>
+                            <option value="popular">Most Funded</option>
+                            <option value="ending">Ending Soon</option>
+                        </select>
+                    </div>
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="caseSearch" placeholder="Search cases...">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cases Grid -->
+            <div class="cases-container">
+                <div class="cases-grid" id="casesGrid">
+                    <!-- Cases will be loaded dynamically -->
+                </div>
+                
+                <!-- Loading State -->
+                <div class="loading-state" id="loadingState">
+                    <div class="loading-spinner"></div>
+                    <p>Loading verified cases...</p>
+                </div>
+                
+                <!-- No Results State -->
+                <div class="no-results" id="noResults" style="display: none;">
+                    <i class="fas fa-search"></i>
+                    <h3>No cases found</h3>
+                    <p>Try adjusting your filters or search terms</p>
+                </div>
+                
+                <!-- Load More Button -->
+                <div class="load-more-container">
+                    <button class="btn btn-secondary" id="loadMoreBtn">
+                        <span>Load More Cases</span>
+                        <i class="fas fa-arrow-down"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Verification Process -->
+    <section class="verification-banner">
+        <div class="container">
+            <div class="verification-content">
+                <div class="verification-icon">
+                    <i class="fas fa-shield-check"></i>
+                </div>
+                <div class="verification-text">
+                    <h2>100% Verified & Secure</h2>
+                    <p>Every case on our platform undergoes a rigorous 4-step verification process to ensure authenticity and need. We verify identity, documents, and track fund utilization.</p>
+                    <a href="about.html#verification" class="verification-link">
+                        Learn about our verification process <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Make a Difference?</h2>
+                <p>Your donation can change someone's life today. Browse through our verified cases and contribute with confidence.</p>
+                <div class="cta-buttons">
+                    <a href="donate.html" class="btn btn-primary btn-large">Make a Donation Now</a>
+                    <a href="contact.html" class="btn btn-secondary btn-large">Have Questions? Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Care & Share</span>
+                    </div>
+                    <p class="footer-description">A trusted donation platform connecting verified financial aid cases with compassionate donors through complete transparency.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cases.html">Verified Cases</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="dashboard.html">Donor Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Transparency Report</a></li>
+                        <li><a href="#">Verification Process</a></li>
+                        <li><a href="#">Impact Stories</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Charity Street, Hope City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-HELP</li>
+                        <li><i class="fas fa-envelope"></i> support@careandshare.org</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Care & Share. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <div class="footer-certifications">
+                    <span class="cert-badge"><i class="fas fa-lock"></i> SSL Secured</span>
+                    <span class="cert-badge"><i class="fas fa-shield-alt"></i> GDPR Compliant</span>
+                    <span class="cert-badge"><i class="fas fa-heart"></i> Non-Profit</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script>
+        // Cases Data
+        const casesData = [
+            {
+                id: 1,
+                title: "Heart Surgery for 8-Year-Old",
+                description: "Ali needs urgent heart surgery to correct a congenital defect. His family cannot afford the $15,000 medical expenses.",
+                image: "https://images.pexels.com/photos/4386466/pexels-photo-4386466.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 15000,
+                raised: 10500,
+                category: "medical",
+                verified: true,
+                urgency: "high",
+                location: "Lahore, Pakistan",
+                created: "2023-10-15",
+                endDate: "2023-12-31",
+                donors: 124
+            },
+            {
+                id: 2,
+                title: "Education for Orphaned Siblings",
+                description: "Three siblings lost both parents in an accident. They need support to continue their education and basic living expenses.",
+                image: "https://images.pexels.com/photos/6146970/pexels-photo-6146970.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 8000,
+                raised: 4200,
+                category: "education",
+                verified: true,
+                urgency: "medium",
+                location: "Dhaka, Bangladesh",
+                created: "2023-11-01",
+                endDate: "2024-02-28",
+                donors: 67
+            },
+            {
+                id: 3,
+                title: "Flood Relief for Village",
+                description: "Entire village affected by severe floods needs food, clean water, medicine, and temporary shelter.",
+                image: "https://images.pexels.com/photos/6646914/pexels-photo-6646914.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 25000,
+                raised: 18200,
+                category: "emergency",
+                verified: true,
+                urgency: "high",
+                location: "Sylhet, Bangladesh",
+                created: "2023-10-25",
+                endDate: "2023-12-15",
+                donors: 213
+            },
+            {
+                id: 4,
+                title: "Cancer Treatment for Mother",
+                description: "Single mother diagnosed with breast cancer needs chemotherapy treatment. She has two young children to support.",
+                image: "https://images.pexels.com/photos/4386467/pexels-photo-4386467.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 12000,
+                raised: 7800,
+                category: "medical",
+                verified: true,
+                urgency: "high",
+                location: "Karachi, Pakistan",
+                created: "2023-11-05",
+                endDate: "2024-01-31",
+                donors: 89
+            },
+            {
+                id: 5,
+                title: "School Supplies for Refugee Children",
+                description: "500 refugee children need school supplies, uniforms, and educational materials to continue their education.",
+                image: "https://images.pexels.com/photos/301926/pexels-photo-301926.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 7000,
+                raised: 3500,
+                category: "education",
+                verified: true,
+                urgency: "medium",
+                location: "Cox's Bazar, Bangladesh",
+                created: "2023-10-20",
+                endDate: "2023-12-30",
+                donors: 142
+            },
+            {
+                id: 6,
+                title: "House Fire Recovery",
+                description: "Family lost everything in a house fire. They need funds for temporary housing, clothing, and basic necessities.",
+                image: "https://images.pexels.com/photos/259962/pexels-photo-259962.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 9000,
+                raised: 6200,
+                category: "emergency",
+                verified: true,
+                urgency: "high",
+                location: "Islamabad, Pakistan",
+                created: "2023-11-10",
+                endDate: "2024-01-15",
+                donors: 78
+            },
+            {
+                id: 7,
+                title: "Micro-business for Widow",
+                description: "Widow needs funds to start a small tailoring business to support her three children and become self-sufficient.",
+                image: "https://images.pexels.com/photos/4491881/pexels-photo-4491881.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 3000,
+                raised: 1500,
+                category: "livelihood",
+                verified: true,
+                urgency: "medium",
+                location: "Rawalpindi, Pakistan",
+                created: "2023-11-08",
+                endDate: "2024-02-28",
+                donors: 45
+            },
+            {
+                id: 8,
+                title: "Special Needs Therapy",
+                description: "5-year-old with autism needs specialized therapy sessions and equipment for development.",
+                image: "https://images.pexels.com/photos/3932930/pexels-photo-3932930.jpeg?auto=compress&cs=tinysrgb&w=800",
+                required: 6000,
+                raised: 3200,
+                category: "children",
+                verified: true,
+                urgency: "medium",
+                location: "Delhi, India",
+                created: "2023-10-30",
+                endDate: "2024-03-31",
+                donors: 56
+            }
+        ];
+
+        // Initialize Cases Page
+        document.addEventListener('DOMContentLoaded', function() {
+            initCasesPage();
+        });
+
+        function initCasesPage() {
+            const casesGrid = document.getElementById('casesGrid');
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const sortSelect = document.getElementById('sortBy');
+            const searchInput = document.getElementById('caseSearch');
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+            const loadingState = document.getElementById('loadingState');
+            const noResults = document.getElementById('noResults');
+
+            let currentFilter = 'all';
+            let currentSort = 'newest';
+            let currentSearch = '';
+            let visibleCases = 6; // Show first 6 cases initially
+
+            // Load initial cases
+            loadCases();
+
+            // Filter buttons
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(b => b.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    // Update filter
+                    currentFilter = this.getAttribute('data-filter');
+                    // Reset visible cases
+                    visibleCases = 6;
+                    // Reload cases
+                    loadCases();
+                });
+            });
+
+            // Sort select
+            sortSelect.addEventListener('change', function() {
+                currentSort = this.value;
+                loadCases();
+            });
+
+            // Search input
+            searchInput.addEventListener('input', function() {
+                currentSearch = this.value.toLowerCase();
+                loadCases();
+            });
+
+            // Load more button
+            loadMoreBtn.addEventListener('click', function() {
+                visibleCases += 6;
+                loadCases();
+            });
+
+            function loadCases() {
+                // Show loading
+                loadingState.style.display = 'flex';
+                casesGrid.innerHTML = '';
+                noResults.style.display = 'none';
+                loadMoreBtn.style.display = 'none';
+
+                setTimeout(() => {
+                    let filteredCases = casesData;
+
+                    // Apply filter
+                    if (currentFilter !== 'all') {
+                        filteredCases = filteredCases.filter(caseItem => 
+                            caseItem.category === currentFilter
+                        );
+                    }
+
+                    // Apply search
+                    if (currentSearch) {
+                        filteredCases = filteredCases.filter(caseItem =>
+                            caseItem.title.toLowerCase().includes(currentSearch) ||
+                            caseItem.description.toLowerCase().includes(currentSearch) ||
+                            caseItem.location.toLowerCase().includes(currentSearch)
+                        );
+                    }
+
+                    // Apply sort
+                    switch (currentSort) {
+                        case 'newest':
+                            filteredCases.sort((a, b) => new Date(b.created) - new Date(a.created));
+                            break;
+                        case 'urgent':
+                            filteredCases.sort((a, b) => {
+                                const urgencyOrder = { high: 3, medium: 2, low: 1 };
+                                return urgencyOrder[b.urgency] - urgencyOrder[a.urgency];
+                            });
+                            break;
+                        case 'popular':
+                            filteredCases.sort((a, b) => b.donors - a.donors);
+                            break;
+                        case 'ending':
+                            filteredCases.sort((a, b) => new Date(a.endDate) - new Date(b.endDate));
+                            break;
+                    }
+
+                    // Show/hide no results
+                    if (filteredCases.length === 0) {
+                        loadingState.style.display = 'none';
+                        noResults.style.display = 'block';
+                        return;
+                    }
+
+                    // Show limited cases
+                    const casesToShow = filteredCases.slice(0, visibleCases);
+
+                    // Render cases
+                    casesToShow.forEach(caseItem => {
+                        const progressPercent = (caseItem.raised / caseItem.required) * 100;
+                        const daysLeft = Math.ceil((new Date(caseItem.endDate) - new Date()) / (1000 * 60 * 60 * 24));
+                        
+                        const caseCard = document.createElement('div');
+                        caseCard.className = 'case-card';
+                        caseCard.setAttribute('data-category', caseItem.category);
+                        
+                        caseCard.innerHTML = `
+                            <div class="case-image">
+                                <img src="${caseItem.image}" alt="${caseItem.title}">
+                                ${caseItem.urgency === 'high' ? '<span class="urgent-badge">Urgent</span>' : ''}
+                                <span class="category-badge">${getCategoryName(caseItem.category)}</span>
+                            </div>
+                            <div class="case-content">
+                                <div class="case-header">
+                                    <h3 class="case-title">${caseItem.title}</h3>
+                                    <span class="verification-badge">
+                                        <i class="fas fa-check-circle"></i> Verified
+                                    </span>
+                                </div>
+                                <p class="case-description">${caseItem.description}</p>
+                                
+                                <div class="case-meta">
+                                    <div class="meta-item">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span>${caseItem.location}</span>
+                                    </div>
+                                    <div class="meta-item">
+                                        <i class="fas fa-users"></i>
+                                        <span>${caseItem.donors} donors</span>
+                                    </div>
+                                    <div class="meta-item">
+                                        <i class="fas fa-clock"></i>
+                                        <span>${daysLeft > 0 ? daysLeft + ' days left' : 'Ended'}</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="case-progress">
+                                    <div class="progress-label">
+                                        <span>Raised: $${caseItem.raised.toLocaleString()}</span>
+                                        <span>Goal: $${caseItem.required.toLocaleString()}</span>
+                                    </div>
+                                    <div class="progress-bar">
+                                        <div class="progress-fill" style="width: ${progressPercent}%"></div>
+                                    </div>
+                                    <div class="progress-percent">${Math.round(progressPercent)}% funded</div>
+                                </div>
+                                
+                                <div class="case-footer">
+                                    <div class="case-amount">
+                                        $${caseItem.required.toLocaleString()} <span>needed</span>
+                                    </div>
+                                    <a href="case-details.html?id=${caseItem.id}" class="btn btn-primary">
+                                        View Details
+                                    </a>
+                                </div>
+                            </div>
+                        `;
+                        
+                        casesGrid.appendChild(caseCard);
+                    });
+
+                    // Hide loading
+                    loadingState.style.display = 'none';
+
+                    // Show/hide load more button
+                    if (filteredCases.length > visibleCases) {
+                        loadMoreBtn.style.display = 'flex';
+                    } else {
+                        loadMoreBtn.style.display = 'none';
+                    }
+
+                    // Animate progress bars
+                    setTimeout(() => {
+                        const progressBars = document.querySelectorAll('.progress-fill');
+                        progressBars.forEach(bar => {
+                            const width = bar.style.width;
+                            bar.style.width = '0%';
+                            setTimeout(() => {
+                                bar.style.width = width;
+                            }, 300);
+                        });
+                    }, 100);
+                }, 500); // Simulate loading delay
+            }
+
+            function getCategoryName(category) {
+                const categories = {
+                    medical: 'Medical',
+                    education: 'Education',
+                    emergency: 'Emergency',
+                    livelihood: 'Livelihood',
+                    children: 'Children'
+                };
+                return categories[category] || category;
+            }
+        }
+    </script>
+</body>
+</html>

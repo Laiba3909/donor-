@@ -1,0 +1,967 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor Dashboard | Care & Share</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>Care & Share</span>
+            </div>
+            <div class="loader-spinner"></div>
+            <p>Loading trusted donation platform...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Care & Share</span>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cases.html">Verified Cases</a></li>
+                    <li><a href="donate.html" class="donate-btn">Donate Now</a></li>
+                    <li><a href="dashboard.html" class="dashboard-link active"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Hero -->
+    <section class="dashboard-hero">
+        <div class="container">
+            <div class="dashboard-hero-content">
+                <div class="dashboard-welcome">
+                    <h1>Welcome Back, <span class="user-name">John Donor</span>!</h1>
+                    <p>Track your donations, see your impact, and manage your giving preferences.</p>
+                    <div class="dashboard-stats">
+                        <div class="dashboard-stat">
+                            <i class="fas fa-hand-holding-heart"></i>
+                            <div>
+                                <h3>5</h3>
+                                <p>Total Donations</p>
+                            </div>
+                        </div>
+                        <div class="dashboard-stat">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <div>
+                                <h3>$1,250</h3>
+                                <p>Total Donated</p>
+                            </div>
+                        </div>
+                        <div class="dashboard-stat">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h3>12</h3>
+                                <p>Lives Impacted</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dashboard-actions">
+                    <a href="donate.html" class="btn btn-primary btn-large">
+                        <i class="fas fa-plus"></i> Make New Donation
+                    </a>
+                    <button class="btn btn-secondary" id="downloadReport">
+                        <i class="fas fa-download"></i> Download Report
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Content -->
+    <section class="dashboard-section">
+        <div class="container">
+            <div class="dashboard-container">
+                <!-- Sidebar -->
+                <div class="dashboard-sidebar">
+                    <div class="sidebar-user">
+                        <div class="user-avatar">
+                            <i class="fas fa-user-circle"></i>
+                        </div>
+                        <div class="user-info">
+                            <h3>John Donor</h3>
+                            <p>Verified Donor</p>
+                            <span class="user-badge"><i class="fas fa-check-circle"></i> Trusted Member</span>
+                        </div>
+                    </div>
+                    
+                    <nav class="sidebar-nav">
+                        <a href="#donations" class="sidebar-link active">
+                            <i class="fas fa-history"></i> Donation History
+                        </a>
+                        <a href="#impact" class="sidebar-link">
+                            <i class="fas fa-chart-line"></i> Impact Analytics
+                        </a>
+                        <a href="#saved" class="sidebar-link">
+                            <i class="fas fa-bookmark"></i> Saved Cases
+                        </a>
+                        <a href="#recurring" class="sidebar-link">
+                            <i class="fas fa-redo"></i> Recurring Donations
+                        </a>
+                        <a href="#profile" class="sidebar-link">
+                            <i class="fas fa-user-cog"></i> Profile Settings
+                        </a>
+                        <a href="#documents" class="sidebar-link">
+                            <i class="fas fa-file-invoice"></i> Tax Documents
+                        </a>
+                    </nav>
+                    
+                    <div class="sidebar-help">
+                        <h4>Need Help?</h4>
+                        <p>Our support team is here to assist you with any questions about your donations.</p>
+                        <a href="contact.html" class="btn btn-secondary btn-small">
+                            <i class="fas fa-question-circle"></i> Contact Support
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Main Content -->
+                <div class="dashboard-main">
+                    <!-- Donation History -->
+                    <div class="dashboard-section-content active" id="donations">
+                        <div class="section-header">
+                            <h2>Donation History</h2>
+                            <p>All your donations in one place</p>
+                        </div>
+                        
+                        <div class="donation-filters">
+                            <div class="filter-tabs">
+                                <button class="filter-tab active" data-filter="all">All</button>
+                                <button class="filter-tab" data-filter="completed">Completed</button>
+                                <button class="filter-tab" data-filter="pending">Pending</button>
+                                <button class="filter-tab" data-filter="recurring">Recurring</button>
+                            </div>
+                            <div class="filter-search">
+                                <i class="fas fa-search"></i>
+                                <input type="text" placeholder="Search donations...">
+                            </div>
+                        </div>
+                        
+                        <div class="donations-table-container">
+                            <table class="donations-table">
+                                <thead>
+                                    <tr>
+                                        <th>Date</th>
+                                        <th>Case</th>
+                                        <th>Amount</th>
+                                        <th>Status</th>
+                                        <th>Receipt</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Nov 15, 2023</td>
+                                        <td>
+                                            <div class="case-info">
+                                                <div class="case-title">Heart Surgery for 8-Year-Old</div>
+                                                <div class="case-id">CS-2023-001</div>
+                                            </div>
+                                        </td>
+                                        <td class="amount">$250.00</td>
+                                        <td>
+                                            <span class="status-badge status-completed">
+                                                <i class="fas fa-check-circle"></i> Completed
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button class="btn-icon receipt-btn">
+                                                <i class="fas fa-receipt"></i> View
+                                            </button>
+                                        </td>
+                                        <td>
+                                            <div class="table-actions">
+                                                <button class="btn-icon" title="Track">
+                                                    <i class="fas fa-map-marker-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Share">
+                                                    <i class="fas fa-share-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Save">
+                                                    <i class="fas fa-bookmark"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Nov 10, 2023</td>
+                                        <td>
+                                            <div class="case-info">
+                                                <div class="case-title">Education for Orphaned Siblings</div>
+                                                <div class="case-id">CS-2023-002</div>
+                                            </div>
+                                        </td>
+                                        <td class="amount">$150.00</td>
+                                        <td>
+                                            <span class="status-badge status-completed">
+                                                <i class="fas fa-check-circle"></i> Completed
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button class="btn-icon receipt-btn">
+                                                <i class="fas fa-receipt"></i> View
+                                            </button>
+                                        </td>
+                                        <td>
+                                            <div class="table-actions">
+                                                <button class="btn-icon" title="Track">
+                                                    <i class="fas fa-map-marker-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Share">
+                                                    <i class="fas fa-share-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Save">
+                                                    <i class="fas fa-bookmark"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Nov 5, 2023</td>
+                                        <td>
+                                            <div class="case-info">
+                                                <div class="case-title">Flood Relief for Village</div>
+                                                <div class="case-id">CS-2023-003</div>
+                                            </div>
+                                        </td>
+                                        <td class="amount">$500.00</td>
+                                        <td>
+                                            <span class="status-badge status-delivered">
+                                                <i class="fas fa-truck"></i> Delivered
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button class="btn-icon receipt-btn">
+                                                <i class="fas fa-receipt"></i> View
+                                            </button>
+                                        </td>
+                                        <td>
+                                            <div class="table-actions">
+                                                <button class="btn-icon" title="Track">
+                                                    <i class="fas fa-map-marker-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Share">
+                                                    <i class="fas fa-share-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Save">
+                                                    <i class="fas fa-bookmark"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Nov 1, 2023</td>
+                                        <td>
+                                            <div class="case-info">
+                                                <div class="case-title">Cancer Treatment for Mother</div>
+                                                <div class="case-id">CS-2023-004</div>
+                                            </div>
+                                        </td>
+                                        <td class="amount">$200.00</td>
+                                        <td>
+                                            <span class="status-badge status-processing">
+                                                <i class="fas fa-spinner"></i> Processing
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button class="btn-icon receipt-btn" disabled>
+                                                <i class="fas fa-receipt"></i> Pending
+                                            </button>
+                                        </td>
+                                        <td>
+                                            <div class="table-actions">
+                                                <button class="btn-icon" title="Track">
+                                                    <i class="fas fa-map-marker-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Share">
+                                                    <i class="fas fa-share-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Save">
+                                                    <i class="fas fa-bookmark"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td>Oct 25, 2023</td>
+                                        <td>
+                                            <div class="case-info">
+                                                <div class="case-title">School Supplies for Refugee Children</div>
+                                                <div class="case-id">CS-2023-005</div>
+                                            </div>
+                                        </td>
+                                        <td class="amount">$100.00</td>
+                                        <td>
+                                            <span class="status-badge status-completed">
+                                                <i class="fas fa-check-circle"></i> Completed
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <button class="btn-icon receipt-btn">
+                                                <i class="fas fa-receipt"></i> View
+                                            </button>
+                                        </td>
+                                        <td>
+                                            <div class="table-actions">
+                                                <button class="btn-icon" title="Track">
+                                                    <i class="fas fa-map-marker-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Share">
+                                                    <i class="fas fa-share-alt"></i>
+                                                </button>
+                                                <button class="btn-icon" title="Save">
+                                                    <i class="fas fa-bookmark"></i>
+                                                </button>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <div class="table-footer">
+                            <div class="table-summary">
+                                Showing 5 of 5 donations
+                            </div>
+                            <div class="table-export">
+                                <button class="btn btn-secondary">
+                                    <i class="fas fa-file-export"></i> Export to CSV
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Impact Analytics -->
+                    <div class="dashboard-section-content" id="impact">
+                        <div class="section-header">
+                            <h2>Impact Analytics</h2>
+                            <p>See the difference you've made</p>
+                        </div>
+                        
+                        <div class="impact-cards">
+                            <div class="impact-card">
+                                <div class="impact-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <div class="impact-content">
+                                    <h3>Medical Support</h3>
+                                    <div class="impact-stats">
+                                        <div class="impact-stat">
+                                            <h4>$700</h4>
+                                            <p>Total Donated</p>
+                                        </div>
+                                        <div class="impact-stat">
+                                            <h4>3</h4>
+                                            <p>Cases Supported</p>
+                                        </div>
+                                    </div>
+                                    <div class="impact-bar">
+                                        <div class="bar-fill" style="width: 70%"></div>
+                                    </div>
+                                    <p class="impact-note">Your donations helped provide critical medical care</p>
+                                </div>
+                            </div>
+                            
+                            <div class="impact-card">
+                                <div class="impact-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <div class="impact-content">
+                                    <h3>Education Support</h3>
+                                    <div class="impact-stats">
+                                        <div class="impact-stat">
+                                            <h4>$250</h4>
+                                            <p>Total Donated</p>
+                                        </div>
+                                        <div class="impact-stat">
+                                            <h4>2</h4>
+                                            <p>Cases Supported</p>
+                                        </div>
+                                    </div>
+                                    <div class="impact-bar">
+                                        <div class="bar-fill" style="width: 25%"></div>
+                                    </div>
+                                    <p class="impact-note">Helped children continue their education</p>
+                                </div>
+                            </div>
+                            
+                            <div class="impact-card">
+                                <div class="impact-icon">
+                                    <i class="fas fa-first-aid"></i>
+                                </div>
+                                <div class="impact-content">
+                                    <h3>Emergency Relief</h3>
+                                    <div class="impact-stats">
+                                        <div class="impact-stat">
+                                            <h4>$500</h4>
+                                            <p>Total Donated</p>
+                                        </div>
+                                        <div class="impact-stat">
+                                            <h4>1</h4>
+                                            <p>Cases Supported</p>
+                                        </div>
+                                    </div>
+                                    <div class="impact-bar">
+                                        <div class="bar-fill" style="width: 50%"></div>
+                                    </div>
+                                    <p class="impact-note">Provided immediate disaster relief</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="impact-chart">
+                            <h3>Donation Trend</h3>
+                            <div class="chart-container">
+                                <canvas id="donationChart" width="400" height="200"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Saved Cases -->
+                    <div class="dashboard-section-content" id="saved">
+                        <div class="section-header">
+                            <h2>Saved Cases</h2>
+                            <p>Cases you've bookmarked for later</p>
+                        </div>
+                        
+                        <div class="saved-cases">
+                            <div class="saved-case-card">
+                                <div class="saved-case-image">
+                                    <img src="https://images.pexels.com/photos/3932930/pexels-photo-3932930.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Special Needs Therapy">
+                                </div>
+                                <div class="saved-case-content">
+                                    <h3>Special Needs Therapy</h3>
+                                    <p>5-year-old with autism needs specialized therapy sessions and equipment for development.</p>
+                                    <div class="saved-case-progress">
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 53%"></div>
+                                        </div>
+                                        <div class="progress-text">$3,200 raised of $6,000</div>
+                                    </div>
+                                    <div class="saved-case-actions">
+                                        <a href="case-details.html?id=8" class="btn btn-primary">Donate Now</a>
+                                        <button class="btn btn-secondary remove-saved">
+                                            <i class="fas fa-trash"></i> Remove
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="saved-case-card">
+                                <div class="saved-case-image">
+                                    <img src="https://images.pexels.com/photos/4491881/pexels-photo-4491881.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Micro-business for Widow">
+                                </div>
+                                <div class="saved-case-content">
+                                    <h3>Micro-business for Widow</h3>
+                                    <p>Widow needs funds to start a small tailoring business to support her three children.</p>
+                                    <div class="saved-case-progress">
+                                        <div class="progress-bar">
+                                            <div class="progress-fill" style="width: 50%"></div>
+                                        </div>
+                                        <div class="progress-text">$1,500 raised of $3,000</div>
+                                    </div>
+                                    <div class="saved-case-actions">
+                                        <a href="case-details.html?id=7" class="btn btn-primary">Donate Now</a>
+                                        <button class="btn btn-secondary remove-saved">
+                                            <i class="fas fa-trash"></i> Remove
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="empty-state" id="emptySaved" style="display: none;">
+                            <i class="fas fa-bookmark"></i>
+                            <h3>No Saved Cases</h3>
+                            <p>You haven't saved any cases yet. Browse our <a href="cases.html">verified cases</a> and click the bookmark icon to save them for later.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Profile Settings -->
+                    <div class="dashboard-section-content" id="profile">
+                        <div class="section-header">
+                            <h2>Profile Settings</h2>
+                            <p>Manage your account information and preferences</p>
+                        </div>
+                        
+                        <form class="profile-form">
+                            <div class="form-section">
+                                <h3>Personal Information</h3>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="profileName">Full Name</label>
+                                        <input type="text" id="profileName" value="John Donor">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="profileEmail">Email Address</label>
+                                        <input type="email" id="profileEmail" value="john.donor@example.com">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="profilePhone">Phone Number</label>
+                                        <input type="tel" id="profilePhone" value="+1 (555) 123-4567">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="profileCountry">Country</label>
+                                        <select id="profileCountry">
+                                            <option value="US" selected>United States</option>
+                                            <option value="CA">Canada</option>
+                                            <option value="UK">United Kingdom</option>
+                                            <option value="AU">Australia</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>Notification Preferences</h3>
+                                <div class="preferences">
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="notifyEmail" checked>
+                                        <label for="notifyEmail">Email notifications about donation updates</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="notifySMS">
+                                        <label for="notifySMS">SMS notifications for urgent cases</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="notifyNewsletter" checked>
+                                        <label for="notifyNewsletter">Monthly newsletter with impact stories</label>
+                                    </div>
+                                    <div class="checkbox-group">
+                                        <input type="checkbox" id="notifyRecurring">
+                                        <label for="notifyRecurring">Reminders for recurring donations</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-section">
+                                <h3>Privacy Settings</h3>
+                                <div class="privacy-options">
+                                    <div class="radio-group">
+                                        <input type="radio" id="privacyPublic" name="privacy">
+                                        <label for="privacyPublic">Show my name publicly as a donor</label>
+                                    </div>
+                                    <div class="radio-group">
+                                        <input type="radio" id="privacyAnonymous" name="privacy" checked>
+                                        <label for="privacyAnonymous">Donate anonymously</label>
+                                    </div>
+                                    <div class="radio-group">
+                                        <input type="radio" id="privacyInitials" name="privacy">
+                                        <label for="privacyInitials">Show only my initials</label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary">Cancel</button>
+                                <button type="submit" class="btn btn-primary">Save Changes</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Care & Share</span>
+                    </div>
+                    <p class="footer-description">A trusted donation platform connecting verified financial aid cases with compassionate donors through complete transparency.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cases.html">Verified Cases</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="dashboard.html">Donor Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Transparency Report</a></li>
+                        <li><a href="#">Verification Process</a></li>
+                        <li><a href="#">Impact Stories</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Charity Street, Hope City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-HELP</li>
+                        <li><i class="fas fa-envelope"></i> support@careandshare.org</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Care & Share. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <div class="footer-certifications">
+                    <span class="cert-badge"><i class="fas fa-lock"></i> SSL Secured</span>
+                    <span class="cert-badge"><i class="fas fa-shield-alt"></i> GDPR Compliant</span>
+                    <span class="cert-badge"><i class="fas fa-heart"></i> Non-Profit</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script>
+        // Dashboard JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            initDashboard();
+        });
+
+        function initDashboard() {
+            // Sidebar Navigation
+            const sidebarLinks = document.querySelectorAll('.sidebar-link');
+            const sectionContents = document.querySelectorAll('.dashboard-section-content');
+
+            sidebarLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Remove active class from all links
+                    sidebarLinks.forEach(l => l.classList.remove('active'));
+                    
+                    // Add active class to clicked link
+                    this.classList.add('active');
+                    
+                    // Get target section id
+                    const targetId = this.getAttribute('href').substring(1);
+                    
+                    // Hide all sections
+                    sectionContents.forEach(section => {
+                        section.classList.remove('active');
+                    });
+                    
+                    // Show target section
+                    const targetSection = document.getElementById(targetId);
+                    if (targetSection) {
+                        targetSection.classList.add('active');
+                    }
+                    
+                    // Update URL hash
+                    window.location.hash = targetId;
+                });
+            });
+
+            // Filter Tabs for Donations
+            const filterTabs = document.querySelectorAll('.filter-tab');
+            const donationRows = document.querySelectorAll('.donations-table tbody tr');
+
+            filterTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    // Remove active class from all tabs
+                    filterTabs.forEach(t => t.classList.remove('active'));
+                    
+                    // Add active class to clicked tab
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Filter donation rows
+                    donationRows.forEach(row => {
+                        if (filter === 'all') {
+                            row.style.display = '';
+                        } else {
+                            const statusElement = row.querySelector('.status-badge');
+                            const statusClass = statusElement.className;
+                            
+                            let shouldShow = false;
+                            if (filter === 'completed' && statusClass.includes('status-completed')) {
+                                shouldShow = true;
+                            } else if (filter === 'pending' && statusClass.includes('status-processing')) {
+                                shouldShow = true;
+                            } else if (filter === 'recurring') {
+                                // Example: Check if this is a recurring donation
+                                const caseTitle = row.querySelector('.case-title').textContent;
+                                // For demo, we'll show all for recurring
+                                shouldShow = true;
+                            }
+                            
+                            row.style.display = shouldShow ? '' : 'none';
+                        }
+                    });
+                });
+            });
+
+            // Download Report Button
+            const downloadReportBtn = document.getElementById('downloadReport');
+            if (downloadReportBtn) {
+                downloadReportBtn.addEventListener('click', function() {
+                    // Show download confirmation
+                    const originalText = this.innerHTML;
+                    this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Generating...';
+                    this.disabled = true;
+                    
+                    setTimeout(() => {
+                        // Show success message
+                        showNotification('Report generated successfully! Your download will start shortly.', 'success');
+                        
+                        // Reset button
+                        this.innerHTML = originalText;
+                        this.disabled = false;
+                        
+                        // Simulate download
+                        setTimeout(() => {
+                            window.open('#', '_blank');
+                        }, 1000);
+                    }, 2000);
+                });
+            }
+
+            // Remove Saved Cases
+            const removeSavedBtns = document.querySelectorAll('.remove-saved');
+            const emptySavedState = document.getElementById('emptySaved');
+            const savedCasesContainer = document.querySelector('.saved-cases');
+
+            removeSavedBtns.forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const savedCaseCard = this.closest('.saved-case-card');
+                    
+                    // Add fade out animation
+                    savedCaseCard.style.opacity = '0';
+                    savedCaseCard.style.transform = 'translateX(-20px)';
+                    
+                    setTimeout(() => {
+                        savedCaseCard.remove();
+                        
+                        // Check if no saved cases remain
+                        const remainingCases = document.querySelectorAll('.saved-case-card');
+                        if (remainingCases.length === 0) {
+                            emptySavedState.style.display = 'block';
+                            savedCasesContainer.style.display = 'none';
+                        }
+                    }, 300);
+                });
+            });
+
+            // Profile Form Submission
+            const profileForm = document.querySelector('.profile-form');
+            if (profileForm) {
+                profileForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Show saving indicator
+                    const submitBtn = this.querySelector('button[type="submit"]');
+                    const originalText = submitBtn.innerHTML;
+                    submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Saving...';
+                    submitBtn.disabled = true;
+                    
+                    setTimeout(() => {
+                        // Show success message
+                        showNotification('Profile updated successfully!', 'success');
+                        
+                        // Reset button
+                        submitBtn.innerHTML = originalText;
+                        submitBtn.disabled = false;
+                    }, 1500);
+                });
+            }
+
+            // Initialize Chart (simple implementation)
+            const chartCanvas = document.getElementById('donationChart');
+            if (chartCanvas) {
+                // Simple chart implementation
+                const ctx = chartCanvas.getContext('2d');
+                
+                // Create gradient
+                const gradient = ctx.createLinearGradient(0, 0, 0, 200);
+                gradient.addColorStop(0, 'rgba(46, 204, 113, 0.8)');
+                gradient.addColorStop(1, 'rgba(46, 204, 113, 0.1)');
+                
+                // Draw chart
+                const data = [100, 150, 200, 500, 250]; // Donation amounts
+                const labels = ['Oct', 'Nov', 'Dec', 'Jan', 'Feb'];
+                const maxData = Math.max(...data);
+                
+                // Clear canvas
+                ctx.clearRect(0, 0, chartCanvas.width, chartCanvas.height);
+                
+                // Draw grid
+                ctx.strokeStyle = '#ecf0f1';
+                ctx.lineWidth = 1;
+                
+                // Horizontal lines
+                for (let i = 0; i <= 5; i++) {
+                    const y = (chartCanvas.height - 40) * (i / 5) + 20;
+                    ctx.beginPath();
+                    ctx.moveTo(40, y);
+                    ctx.lineTo(chartCanvas.width - 20, y);
+                    ctx.stroke();
+                    
+                    // Y-axis labels
+                    ctx.fillStyle = '#95a5a6';
+                    ctx.font = '12px Inter';
+                    ctx.fillText(`$${Math.round(maxData * (1 - i/5))}`, 10, y + 4);
+                }
+                
+                // Draw line and area
+                ctx.beginPath();
+                for (let i = 0; i < data.length; i++) {
+                    const x = 40 + (i * (chartCanvas.width - 60) / (data.length - 1));
+                    const y = chartCanvas.height - 20 - (data[i] / maxData) * (chartCanvas.height - 40);
+                    
+                    if (i === 0) {
+                        ctx.moveTo(x, y);
+                    } else {
+                        ctx.lineTo(x, y);
+                    }
+                }
+                
+                // Fill area
+                ctx.lineTo(chartCanvas.width - 20, chartCanvas.height - 20);
+                ctx.lineTo(40, chartCanvas.height - 20);
+                ctx.closePath();
+                
+                ctx.fillStyle = gradient;
+                ctx.fill();
+                
+                // Draw line
+                ctx.strokeStyle = '#2ecc71';
+                ctx.lineWidth = 3;
+                ctx.stroke();
+                
+                // Draw points
+                for (let i = 0; i < data.length; i++) {
+                    const x = 40 + (i * (chartCanvas.width - 60) / (data.length - 1));
+                    const y = chartCanvas.height - 20 - (data[i] / maxData) * (chartCanvas.height - 40);
+                    
+                    ctx.beginPath();
+                    ctx.arc(x, y, 5, 0, Math.PI * 2);
+                    ctx.fillStyle = '#2ecc71';
+                    ctx.fill();
+                    ctx.strokeStyle = '#ffffff';
+                    ctx.lineWidth = 2;
+                    ctx.stroke();
+                    
+                    // X-axis labels
+                    ctx.fillStyle = '#2c3e50';
+                    ctx.font = '14px Inter';
+                    ctx.textAlign = 'center';
+                    ctx.fillText(labels[i], x, chartCanvas.height - 5);
+                }
+            }
+
+            // Show notification function
+            function showNotification(message, type = 'info') {
+                const notification = document.createElement('div');
+                notification.className = `dashboard-notification notification-${type}`;
+                notification.innerHTML = `
+                    <div class="notification-content">
+                        <i class="fas fa-${type === 'success' ? 'check-circle' : 'info-circle'}"></i>
+                        <span>${message}</span>
+                    </div>
+                    <button class="notification-close"><i class="fas fa-times"></i></button>
+                `;
+                
+                // Add styles
+                notification.style.cssText = `
+                    position: fixed;
+                    top: 20px;
+                    right: 20px;
+                    background-color: ${type === 'success' ? '#d5f4e6' : '#e8f4fc'};
+                    color: ${type === 'success' ? '#27ae60' : '#3498db'};
+                    padding: 15px 20px;
+                    border-radius: 8px;
+                    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    min-width: 300px;
+                    max-width: 400px;
+                    z-index: 9999;
+                    animation: slideIn 0.3s ease;
+                `;
+                
+                // Add animation styles
+                const style = document.createElement('style');
+                style.textContent = `
+                    @keyframes slideIn {
+                        from { transform: translateX(100%); opacity: 0; }
+                        to { transform: translateX(0); opacity: 1; }
+                    }
+                `;
+                document.head.appendChild(style);
+                
+                document.body.appendChild(notification);
+                
+                // Close button
+                const closeBtn = notification.querySelector('.notification-close');
+                closeBtn.addEventListener('click', () => {
+                    notification.remove();
+                    style.remove();
+                });
+                
+                // Auto remove after 5 seconds
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.remove();
+                        style.remove();
+                    }
+                }, 5000);
+            }
+
+            // Check URL hash on load
+            const hash = window.location.hash.substring(1);
+            if (hash) {
+                const targetLink = document.querySelector(`.sidebar-link[href="#${hash}"]`);
+                if (targetLink) {
+                    targetLink.click();
+                }
+            }
+        }
+    </script>
+</body>
+</html>

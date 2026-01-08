@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Now | Care & Share</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>Care & Share</span>
+            </div>
+            <div class="loader-spinner"></div>
+            <p>Loading trusted donation platform...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Care & Share</span>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cases.html">Verified Cases</a></li>
+                    <li><a href="donate.html" class="donate-btn active">Donate Now</a></li>
+                    <li><a href="dashboard.html" class="dashboard-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Donate Hero -->
+    <section class="page-hero donate-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Make a Donation</h1>
+                <p>Your contribution makes a real difference. 100% of your donation goes directly to verified cases.</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <i class="fas fa-shield-check"></i>
+                        <span>100% Verified Cases</span>
+                    </div>
+                    <div class="hero-stat">
+                        <i class="fas fa-lock"></i>
+                        <span>Secure Payment</span>
+                    </div>
+                    <div class="hero-stat">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Track Your Impact</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section class="donate-section">
+        <div class="container">
+            <div class="donate-container">
+                <!-- Donation Form -->
+                <div class="donate-form-container">
+                    <div class="donation-progress">
+                        <div class="progress-step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <div class="step-label">Select Amount</div>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <div class="step-number">2</div>
+                            <div class="step-label">Your Details</div>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <div class="step-number">3</div>
+                            <div class="step-label">Payment</div>
+                        </div>
+                        <div class="progress-step" data-step="4">
+                            <div class="step-number">4</div>
+                            <div class="step-label">Confirmation</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 1: Select Amount -->
+                    <div class="donation-step active" id="step1">
+                        <div class="step-header">
+                            <h2>Select Donation Amount</h2>
+                            <p>Choose how much you'd like to donate</p>
+                        </div>
+                        
+                        <div class="amount-options">
+                            <div class="amount-option" data-amount="25">
+                                <div class="amount-circle">$25</div>
+                                <p>Provides school supplies for 1 child</p>
+                            </div>
+                            <div class="amount-option" data-amount="50">
+                                <div class="amount-circle">$50</div>
+                                <p>Covers medical consultation for 2 people</p>
+                            </div>
+                            <div class="amount-option active" data-amount="100">
+                                <div class="amount-circle">$100</div>
+                                <p>Supports emergency food for a family</p>
+                            </div>
+                            <div class="amount-option" data-amount="250">
+                                <div class="amount-circle">$250</div>
+                                <p>Funds educational materials for 5 children</p>
+                            </div>
+                            <div class="amount-option" data-amount="500">
+                                <div class="amount-circle">$500</div>
+                                <p>Helps with housing for disaster victims</p>
+                            </div>
+                        </div>
+                        
+                        <div class="custom-amount">
+                            <label for="customAmount">Or enter custom amount:</label>
+                            <div class="custom-amount-input">
+                                <span class="currency">$</span>
+                                <input type="number" id="customAmount" min="5" max="10000" placeholder="Enter amount">
+                            </div>
+                        </div>
+                        
+                        <div class="donation-frequency">
+                            <h3>Donation Frequency</h3>
+                            <div class="frequency-options">
+                                <div class="frequency-option active" data-frequency="one-time">
+                                    <i class="fas fa-calendar-day"></i>
+                                    <span>One-time</span>
+                                </div>
+                                <div class="frequency-option" data-frequency="monthly">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Monthly</span>
+                                </div>
+                                <div class="frequency-option" data-frequency="quarterly">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Quarterly</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="step-actions">
+                            <button class="btn btn-primary btn-next" data-next="2">
+                                Continue <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Your Details -->
+                    <div class="donation-step" id="step2">
+                        <div class="step-header">
+                            <h2>Your Information</h2>
+                            <p>Tell us a little about yourself</p>
+                        </div>
+                        
+                        <form class="donor-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="donorFirstName">First Name *</label>
+                                    <input type="text" id="donorFirstName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="donorLastName">Last Name *</label>
+                                    <input type="text" id="donorLastName" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="donorEmail">Email Address *</label>
+                                <input type="email" id="donorEmail" required>
+                                <p class="help-text">We'll send your donation receipt to this email</p>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="donorPhone">Phone Number</label>
+                                <input type="tel" id="donorPhone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="donorCountry">Country *</label>
+                                <select id="donorCountry" required>
+                                    <option value="">Select Country</option>
+                                    <option value="US" selected>United States</option>
+                                    <option value="CA">Canada</option>
+                                    <option value="UK">United Kingdom</option>
+                                    <option value="AU">Australia</option>
+                                    <option value="IN">India</option>
+                                    <option value="PK">Pakistan</option>
+                                    <option value="BD">Bangladesh</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="newsletterOptIn" checked>
+                                <label for="newsletterOptIn">Send me occasional updates about the impact of my donation</label>
+                            </div>
+                            
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="anonymousDonation">
+                                <label for="anonymousDonation">Make this donation anonymously</label>
+                            </div>
+                            
+                            <div class="step-actions">
+                                <button type="button" class="btn btn-secondary btn-prev" data-prev="1">
+                                    <i class="fas fa-arrow-left"></i> Back
+                                </button>
+                                <button type="button" class="btn btn-primary btn-next" data-next="3">
+                                    Continue <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Step 3: Payment -->
+                    <div class="donation-step" id="step3">
+                        <div class="step-header">
+                            <h2>Payment Method</h2>
+                            <p>Choose how you'd like to pay</p>
+                        </div>
+                        
+                        <div class="payment-methods">
+                            <div class="payment-method active" data-method="card">
+                                <div class="method-header">
+                                    <i class="fas fa-credit-card"></i>
+                                    <div>
+                                        <h3>Credit/Debit Card</h3>
+                                        <p>Pay with Visa, Mastercard, or American Express</p>
+                                    </div>
+                                </div>
+                                <div class="method-content">
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="cardNumber">Card Number</label>
+                                            <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-row">
+                                        <div class="form-group">
+                                            <label for="cardName">Name on Card</label>
+                                            <input type="text" id="cardName" placeholder="John Doe">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="cardExpiry">Expiry Date</label>
+                                            <input type="text" id="cardExpiry" placeholder="MM/YY">
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="cardCVC">CVC</label>
+                                            <input type="text" id="cardCVC" placeholder="123">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="payment-method" data-method="paypal">
+                                <div class="method-header">
+                                    <i class="fab fa-paypal"></i>
+                                    <div>
+                                        <h3>PayPal</h3>
+                                        <p>Pay securely with your PayPal account</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="payment-method" data-method="bank">
+                                <div class="method-header">
+                                    <i class="fas fa-university"></i>
+                                    <div>
+                                        <h3>Bank Transfer</h3>
+                                        <p>Transfer funds directly from your bank account</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="donation-summary">
+                            <h3>Donation Summary</h3>
+                            <div class="summary-details">
+                                <div class="summary-item">
+                                    <span>Amount:</span>
+                                    <span id="summaryAmount">$100.00</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Frequency:</span>
+                                    <span id="summaryFrequency">One-time</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span>Processing Fee:</span>
+                                    <span>$0.00</span>
+                                </div>
+                                <div class="summary-total">
+                                    <span>Total:</span>
+                                    <span id="summaryTotal">$100.00</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="security-notice">
+                            <i class="fas fa-lock"></i>
+                            <p>Your payment information is secured with 256-bit SSL encryption. We never store your full card details.</p>
+                        </div>
+                        
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-secondary btn-prev" data-prev="2">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button type="button" class="btn btn-primary btn-complete">
+                                Complete Donation <i class="fas fa-heart"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4: Confirmation -->
+                    <div class="donation-step" id="step4">
+                        <div class="confirmation-content">
+                            <div class="confirmation-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h2>Thank You for Your Donation!</h2>
+                            <p>Your generous contribution will make a real difference in someone's life.</p>
+                            
+                            <div class="confirmation-details">
+                                <div class="detail-card">
+                                    <h4>Donation Details</h4>
+                                    <div class="detail-item">
+                                        <span>Amount:</span>
+                                        <span id="confirmAmount">$100.00</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Frequency:</span>
+                                        <span id="confirmFrequency">One-time</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Transaction ID:</span>
+                                        <span>TX-2023-001234</span>
+                                    </div>
+                                    <div class="detail-item">
+                                        <span>Date:</span>
+                                        <span id="confirmDate">November 15, 2023</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="detail-card">
+                                    <h4>What Happens Next?</h4>
+                                    <ul class="next-steps">
+                                        <li><i class="fas fa-envelope"></i> You'll receive a confirmation email with receipt</li>
+                                        <li><i class="fas fa-chart-line"></i> Track your donation impact in your dashboard</li>
+                                        <li><i class="fas fa-bell"></i> Get updates on how your donation is being used</li>
+                                        <li><i class="fas fa-file-invoice"></i> Tax receipt will be sent by January 31st</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="confirmation-actions">
+                                <a href="dashboard.html" class="btn btn-primary">
+                                    <i class="fas fa-tachometer-alt"></i> Go to Dashboard
+                                </a>
+                                <a href="cases.html" class="btn btn-secondary">
+                                    <i class="fas fa-hand-holding-heart"></i> Support Another Case
+                                </a>
+                                <button class="btn btn-secondary" id="printReceipt">
+                                    <i class="fas fa-print"></i> Print Receipt
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Donation Info Sidebar -->
+                <div class="donate-sidebar">
+                    <div class="sidebar-card">
+                        <div class="card-header">
+                            <h3>Your Impact</h3>
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <div class="card-body">
+                            <div class="impact-item">
+                                <i class="fas fa-stethoscope"></i>
+                                <div>
+                                    <h4>Medical Care</h4>
+                                    <p>Your donation helps provide essential medical treatment</p>
+                                </div>
+                            </div>
+                            <div class="impact-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h4>Education</h4>
+                                    <p>Support children's education and future opportunities</p>
+                                </div>
+                            </div>
+                            <div class="impact-item">
+                                <i class="fas fa-home"></i>
+                                <div>
+                                    <h4>Basic Needs</h4>
+                                    <p>Provide food, shelter, and necessities for families</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <div class="card-header">
+                            <h3>Why Donate With Us?</h3>
+                            <i class="fas fa-shield-check"></i>
+                        </div>
+                        <div class="card-body">
+                            <ul class="trust-list">
+                                <li><i class="fas fa-check-circle"></i> 100% verified cases</li>
+                                <li><i class="fas fa-check-circle"></i> Complete transparency</li>
+                                <li><i class="fas fa-check-circle"></i> No hidden fees</li>
+                                <li><i class="fas fa-check-circle"></i> Tax-deductible donations</li>
+                                <li><i class="fas fa-check-circle"></i> Regular impact updates</li>
+                                <li><i class="fas fa-check-circle"></i> Secure payment processing</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-card">
+                        <div class="card-header">
+                            <h3>Need Help?</h3>
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <div class="card-body">
+                            <p>Our team is here to help with any questions about your donation.</p>
+                            <div class="help-contacts">
+                                <a href="contact.html" class="help-contact">
+                                    <i class="fas fa-envelope"></i>
+                                    <span>Email Support</span>
+                                </a>
+                                <a href="contact.html" class="help-contact">
+                                    <i class="fas fa-phone"></i>
+                                    <span>Call Us</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Care & Share</span>
+                    </div>
+                    <p class="footer-description">A trusted donation platform connecting verified financial aid cases with compassionate donors through complete transparency.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cases.html">Verified Cases</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="dashboard.html">Donor Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Transparency Report</a></li>
+                        <li><a href="#">Verification Process</a></li>
+                        <li><a href="#">Impact Stories</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Charity Street, Hope City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-HELP</li>
+                        <li><i class="fas fa-envelope"></i> support@careandshare.org</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Care & Share. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <div class="footer-certifications">
+                    <span class="cert-badge"><i class="fas fa-lock"></i> SSL Secured</span>
+                    <span class="cert-badge"><i class="fas fa-shield-alt"></i> GDPR Compliant</span>
+                    <span class="cert-badge"><i class="fas fa-heart"></i> Non-Profit</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script>
+        // Donation Page JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            initDonationPage();
+        });
+
+        function initDonationPage() {
+            // Current donation data
+            let donationData = {
+                amount: 100,
+                frequency: 'one-time',
+                paymentMethod: 'card',
+                donorInfo: {},
+                summary: {}
+            };
+
+            // Step navigation
+            const progressSteps = document.querySelectorAll('.progress-step');
+            const donationSteps = document.querySelectorAll('.donation-step');
+            const nextButtons = document.querySelectorAll('.btn-next');
+            const prevButtons = document.querySelectorAll('.btn-prev');
+            const completeButton = document.querySelector('.btn-complete');
+            const printReceiptBtn = document.getElementById('printReceipt');
+
+            // Initialize first step
+            updateProgress(1);
+
+            // Amount selection
+            const amountOptions = document.querySelectorAll('.amount-option');
+            const customAmountInput = document.getElementById('customAmount');
+            
+            amountOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    // Remove active class from all options
+                    amountOptions.forEach(opt => opt.classList.remove('active'));
+                    
+                    // Add active class to clicked option
+                    this.classList.add('active');
+                    
+                    // Update donation amount
+                    const amount = parseInt(this.getAttribute('data-amount'));
+                    donationData.amount = amount;
+                    
+                    // Clear custom amount input
+                    customAmountInput.value = '';
+                    
+                    // Update summary
+                    updateSummary();
+                });
+            });
+
+            // Custom amount input
+            customAmountInput.addEventListener('input', function() {
+                const amount = parseInt(this.value) || 0;
+                
+                if (amount >= 5 && amount <= 10000) {
+                    donationData.amount = amount;
+                    
+                    // Remove active class from preset amounts
+                    amountOptions.forEach(opt => opt.classList.remove('active'));
+                    
+                    // Update summary
+                    updateSummary();
+                }
+            });
+
+            // Frequency selection
+            const frequencyOptions = document.querySelectorAll('.frequency-option');
+            
+            frequencyOptions.forEach(option => {
+                option.addEventListener('click', function() {
+                    // Remove active class from all options
+                    frequencyOptions.forEach(opt => opt.classList.remove('active'));
+                    
+                    // Add active class to clicked option
+                    this.classList.add('active');
+                    
+                    // Update donation frequency
+                    donationData.frequency = this.getAttribute('data-frequency');
+                    
+                    // Update summary
+                    updateSummary();
+                });
+            });
+
+            // Payment method selection
+            const paymentMethods = document.querySelectorAll('.payment-method');
+            
+            paymentMethods.forEach(method => {
+                method.addEventListener('click', function() {
+                    // Remove active class from all methods
+                    paymentMethods.forEach(m => m.classList.remove('active'));
+                    
+                    // Add active class to clicked method
+                    this.classList.add('active');
+                    
+                    // Update payment method
+                    donationData.paymentMethod = this.getAttribute('data-method');
+                });
+            });
+
+            // Next button click
+            nextButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const nextStep = parseInt(this.getAttribute('data-next'));
+                    
+                    // Validate current step before proceeding
+                    if (validateCurrentStep(nextStep - 1)) {
+                        goToStep(nextStep);
+                    }
+                });
+            });
+
+            // Previous button click
+            prevButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const prevStep = parseInt(this.getAttribute('data-prev'));
+                    goToStep(prevStep);
+                });
+            });
+
+            // Complete donation button
+            if (completeButton) {
+                completeButton.addEventListener('click', function() {
+                    // Validate step 3 before completing
+                    if (validateCurrentStep(3)) {
+                        // Simulate payment processing
+                        const originalText = this.innerHTML;
+                        this.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processing...';
+                        this.disabled = true;
+                        
+                        // Collect donor info from step 2
+                        collectDonorInfo();
+                        
+                        // Update confirmation details
+                        updateConfirmation();
+                        
+                        setTimeout(() => {
+                            // Go to confirmation step
+                            goToStep(4);
+                            
+                            // Reset button
+                            this.innerHTML = originalText;
+                            this.disabled = false;
+                            
+                            // Show success message
+                            showNotification('Donation processed successfully! Thank you for your generosity.', 'success');
+                        }, 2000);
+                    }
+                });
+            }
+
+            // Print receipt button
+            if (printReceiptBtn) {
+                printReceiptBtn.addEventListener('click', function() {
+                    window.print();
+                });
+            }
+
+            // Helper functions
+            function goToStep(stepNumber) {
+                // Hide all steps
+                donationSteps.forEach(step => {
+                    step.classList.remove('active');
+                });
+                
+                // Show selected step
+                const targetStep = document.getElementById(`step${stepNumber}`);
+                if (targetStep) {
+                    targetStep.classList.add('active');
+                }
+                
+                // Update progress indicator
+                updateProgress(stepNumber);
+                
+                // Scroll to top of form
+                window.scrollTo({
+                    top: document.querySelector('.donate-form-container').offsetTop - 100,
+                    behavior: 'smooth'
+                });
+            }
+
+            function updateProgress(currentStep) {
+                progressSteps.forEach(step => {
+                    const stepNumber = parseInt(step.getAttribute('data-step'));
+                    
+                    step.classList.remove('active');
+                    step.classList.remove('completed');
+                    
+                    if (stepNumber < currentStep) {
+                        step.classList.add('completed');
+                    } else if (stepNumber === currentStep) {
+                        step.classList.add('active');
+                    }
+                });
+            }
+
+            function validateCurrentStep(stepNumber) {
+                switch(stepNumber) {
+                    case 1:
+                        // Validate amount
+                        if (donationData.amount < 5) {
+                            showNotification('Minimum donation amount is $5', 'error');
+                            return false;
+                        }
+                        return true;
+                        
+                    case 2:
+                        // Validate donor info
+                        const firstName = document.getElementById('donorFirstName');
+                        const lastName = document.getElementById('donorLastName');
+                        const email = document.getElementById('donorEmail');
+                        const country = document.getElementById('donorCountry');
+                        
+                        if (!firstName.value.trim()) {
+                            showNotification('Please enter your first name', 'error');
+                            firstName.focus();
+                            return false;
+                        }
+                        
+                        if (!lastName.value.trim()) {
+                            showNotification('Please enter your last name', 'error');
+                            lastName.focus();
+                            return false;
+                        }
+                        
+                        if (!email.value.trim()) {
+                            showNotification('Please enter your email address', 'error');
+                            email.focus();
+                            return false;
+                        }
+                        
+                        if (!isValidEmail(email.value)) {
+                            showNotification('Please enter a valid email address', 'error');
+                            email.focus();
+                            return false;
+                        }
+                        
+                        if (!country.value) {
+                            showNotification('Please select your country', 'error');
+                            country.focus();
+                            return false;
+                        }
+                        
+                        return true;
+                        
+                    case 3:
+                        // Validate payment
+                        if (donationData.paymentMethod === 'card') {
+                            const cardNumber = document.getElementById('cardNumber');
+                            const cardName = document.getElementById('cardName');
+                            const cardExpiry = document.getElementById('cardExpiry');
+                            const cardCVC = document.getElementById('cardCVC');
+                            
+                            if (!cardNumber.value.trim() || cardNumber.value.replace(/\s/g, '').length < 16) {
+                                showNotification('Please enter a valid card number', 'error');
+                                cardNumber.focus();
+                                return false;
+                            }
+                            
+                            if (!cardName.value.trim()) {
+                                showNotification('Please enter the name on card', 'error');
+                                cardName.focus();
+                                return false;
+                            }
+                            
+                            if (!cardExpiry.value.trim() || !/^\d{2}\/\d{2}$/.test(cardExpiry.value)) {
+                                showNotification('Please enter a valid expiry date (MM/YY)', 'error');
+                                cardExpiry.focus();
+                                return false;
+                            }
+                            
+                            if (!cardCVC.value.trim() || cardCVC.value.length < 3) {
+                                showNotification('Please enter a valid CVC code', 'error');
+                                cardCVC.focus();
+                                return false;
+                            }
+                        }
+                        return true;
+                        
+                    default:
+                        return true;
+                }
+            }
+
+            function collectDonorInfo() {
+                donationData.donorInfo = {
+                    firstName: document.getElementById('donorFirstName').value,
+                    lastName: document.getElementById('donorLastName').value,
+                    email: document.getElementById('donorEmail').value,
+                    phone: document.getElementById('donorPhone').value,
+                    country: document.getElementById('donorCountry').value,
+                    newsletter: document.getElementById('newsletterOptIn').checked,
+                    anonymous: document.getElementById('anonymousDonation').checked
+                };
+            }
+
+            function updateSummary() {
+                // Update summary in step 3
+                const summaryAmount = document.getElementById('summaryAmount');
+                const summaryFrequency = document.getElementById('summaryFrequency');
+                const summaryTotal = document.getElementById('summaryTotal');
+                
+                if (summaryAmount) {
+                    summaryAmount.textContent = `$${donationData.amount.toFixed(2)}`;
+                }
+                
+                if (summaryFrequency) {
+                    const frequencyText = {
+                        'one-time': 'One-time',
+                        'monthly': 'Monthly',
+                        'quarterly': 'Quarterly'
+                    };
+                    summaryFrequency.textContent = frequencyText[donationData.frequency] || 'One-time';
+                }
+                
+                if (summaryTotal) {
+                    summaryTotal.textContent = `$${donationData.amount.toFixed(2)}`;
+                }
+            }
+
+            function updateConfirmation() {
+                // Update confirmation details in step 4
+                const confirmAmount = document.getElementById('confirmAmount');
+                const confirmFrequency = document.getElementById('confirmFrequency');
+                const confirmDate = document.getElementById('confirmDate');
+                
+                if (confirmAmount) {
+                    confirmAmount.textContent = `$${donationData.amount.toFixed(2)}`;
+                }
+                
+                if (confirmFrequency) {
+                    const frequencyText = {
+                        'one-time': 'One-time',
+                        'monthly': 'Monthly',
+                        'quarterly': 'Quarterly'
+                    };
+                    confirmFrequency.textContent = frequencyText[donationData.frequency] || 'One-time';
+                }
+                
+                if (confirmDate) {
+                    const now = new Date();
+                    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+                    confirmDate.textContent = now.toLocaleDateString('en-US', options);
+                }
+            }
+
+            function isValidEmail(email) {
+                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                return emailRegex.test(email);
+            }
+
+            function showNotification(message, type = 'info') {
+                const notification = document.createElement('div');
+                notification.className = `donation-notification notification-${type}`;
+                notification.innerHTML = `
+                    <div class="notification-content">
+                        <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : 'info-circle'}"></i>
+                        <span>${message}</span>
+                    </div>
+                    <button class="notification-close"><i class="fas fa-times"></i></button>
+                `;
+                
+                // Add styles
+                notification.style.cssText = `
+                    position: fixed;
+                    top: 20px;
+                    right: 20px;
+                    background-color: ${type === 'success' ? '#d5f4e6' : type === 'error' ? '#fdeaea' : '#e8f4fc'};
+                    color: ${type === 'success' ? '#27ae60' : type === 'error' ? '#e74c3c' : '#3498db'};
+                    padding: 15px 20px;
+                    border-radius: 8px;
+                    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    min-width: 300px;
+                    max-width: 400px;
+                    z-index: 9999;
+                    animation: slideIn 0.3s ease;
+                `;
+                
+                document.body.appendChild(notification);
+                
+                // Close button
+                const closeBtn = notification.querySelector('.notification-close');
+                closeBtn.addEventListener('click', () => {
+                    notification.remove();
+                });
+                
+                // Auto remove after 5 seconds
+                setTimeout(() => {
+                    if (notification.parentNode) {
+                        notification.remove();
+                    }
+                }, 5000);
+            }
+
+            // Initialize summary
+            updateSummary();
+        }
+    </script>
+</body>
+</html>

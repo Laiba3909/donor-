@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Care & Share</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="page.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>Care & Share</span>
+            </div>
+            <div class="loader-spinner"></div>
+            <p>Loading trusted donation platform...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Care & Share</span>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cases.html">Verified Cases</a></li>
+                    <li><a href="donate.html" class="donate-btn">Donate Now</a></li>
+                    <li><a href="dashboard.html" class="dashboard-link"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="page-hero-content">
+                <h1>Contact Us</h1>
+                <p>We're here to help! Reach out to us with any questions, concerns, or feedback about our platform.</p>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <i class="fas fa-clock"></i>
+                        <span>24-48 Hour Response Time</span>
+                    </div>
+                    <div class="hero-stat">
+                        <i class="fas fa-headset"></i>
+                        <span>Dedicated Support Team</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Visit Our Office</h3>
+                        <p>123 Charity Street<br>Hope City, HC 12345<br>United States</p>
+                        <a href="#" class="contact-link">
+                            Get Directions <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Call Us</h3>
+                        <p>+1 (555) 123-HELP<br>+1 (555) 123-SUPPORT</p>
+                        <p class="contact-hours">Mon-Fri: 9AM-6PM EST</p>
+                        <a href="tel:+15551234567" class="contact-link">
+                            Call Now <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email Us</h3>
+                        <p>General: support@careandshare.org<br>Donations: donations@careandshare.org<br>Verification: verify@careandshare.org</p>
+                        <a href="mailto:support@careandshare.org" class="contact-link">
+                            Send Email <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Live Chat</h3>
+                        <p>Chat with our support team in real-time during business hours.</p>
+                        <button class="btn btn-primary chat-btn">
+                            Start Live Chat <i class="fas fa-comment-dots"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <div class="form-header">
+                        <h2>Send Us a Message</h2>
+                        <p>Fill out the form below and we'll get back to you as soon as possible.</p>
+                    </div>
+                    
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">Full Name *</label>
+                                <input type="text" id="contactName" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactEmail">Email Address *</label>
+                                <input type="email" id="contactEmail" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="phone">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="">Select a subject</option>
+                                <option value="donation">Donation Questions</option>
+                                <option value="case">Case Verification</option>
+                                <option value="technical">Technical Support</option>
+                                <option value="partnership">Partnership Inquiry</option>
+                                <option value="feedback">Feedback & Suggestions</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage">Message *</label>
+                            <textarea id="contactMessage" name="message" rows="6" required></textarea>
+                        </div>
+                        
+                        <div class="form-group checkbox-group">
+                            <input type="checkbox" id="contactConsent" name="consent" required>
+                            <label for="contactConsent">I consent to Care & Share collecting my data for the purpose of responding to my inquiry.</label>
+                        </div>
+                        
+                        <div id="contactError" class="error-message"></div>
+                        <div id="contactSuccess" class="success-message"></div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <span class="btn-text">Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find quick answers to common questions about our platform</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How are cases verified?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Every case undergoes a rigorous 4-step verification process: document collection, background verification, need assessment, and final approval by our ethics committee. We verify identity, medical reports, financial statements, and track fund utilization.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What percentage of my donation reaches the beneficiary?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>100% of your donation goes directly to the verified case. Our operational costs are covered by separate grants and corporate partnerships, ensuring your entire contribution supports those in need.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How can I track my donation?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>After donating, you'll receive a confirmation email with a tracking ID. You can also log into your dashboard to see real-time updates on case progress, fund utilization, and impact reports.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Are donations tax-deductible?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, Care & Share is a registered 501(c)(3) non-profit organization. All donations are tax-deductible to the extent allowed by law. You'll receive a receipt for tax purposes after each donation.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How long does case verification take?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our standard verification process takes 3-5 business days for complete cases. Urgent cases may be expedited to 24-48 hours. We'll notify you via email once verification is complete.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-cta">
+                <p>Still have questions? <a href="#contactForm">Contact our support team</a> or call us at <strong>+1 (555) 123-HELP</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Care & Share</span>
+                    </div>
+                    <p class="footer-description">A trusted donation platform connecting verified financial aid cases with compassionate donors through complete transparency.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cases.html">Verified Cases</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="dashboard.html">Donor Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Transparency Report</a></li>
+                        <li><a href="#">Verification Process</a></li>
+                        <li><a href="#">Impact Stories</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Charity Street, Hope City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-HELP</li>
+                        <li><i class="fas fa-envelope"></i> support@careandshare.org</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Care & Share. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <div class="footer-certifications">
+                    <span class="cert-badge"><i class="fas fa-lock"></i> SSL Secured</span>
+                    <span class="cert-badge"><i class="fas fa-shield-alt"></i> GDPR Compliant</span>
+                    <span class="cert-badge"><i class="fas fa-heart"></i> Non-Profit</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+    <script>
+        // Contact Page JavaScript
+        document.addEventListener('DOMContentLoaded', function() {
+            initContactPage();
+        });
+
+        function initContactPage() {
+            // FAQ Accordion
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function() {
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+                    
+                    // Toggle answer
+                    answer.style.display = answer.style.display === 'block' ? 'none' : 'block';
+                    
+                    // Toggle icon
+                    icon.classList.toggle('fa-chevron-down');
+                    icon.classList.toggle('fa-chevron-up');
+                    
+                    // Close other FAQs
+                    faqQuestions.forEach(otherQuestion => {
+                        if (otherQuestion !== this) {
+                            const otherAnswer = otherQuestion.nextElementSibling;
+                            const otherIcon = otherQuestion.querySelector('i');
+                            otherAnswer.style.display = 'none';
+                            otherIcon.classList.remove('fa-chevron-up');
+                            otherIcon.classList.add('fa-chevron-down');
+                        }
+                    });
+                });
+            });
+
+            // Contact Form Submission
+            const contactForm = document.getElementById('contactForm');
+            const contactError = document.getElementById('contactError');
+            const contactSuccess = document.getElementById('contactSuccess');
+            
+            contactForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                // Reset messages
+                contactError.textContent = '';
+                contactError.style.display = 'none';
+                contactSuccess.textContent = '';
+                contactSuccess.style.display = 'none';
+                
+                // Get form values
+                const name = document.getElementById('contactName').value.trim();
+                const email = document.getElementById('contactEmail').value.trim();
+                const subject = document.getElementById('contactSubject').value;
+                const message = document.getElementById('contactMessage').value.trim();
+                const consent = document.getElementById('contactConsent').checked;
+                
+                // Validation
+                let isValid = true;
+                let errorMessage = '';
+                
+                if (!name) {
+                    isValid = false;
+                    errorMessage += 'Please enter your name.<br>';
+                }
+                
+                if (!email) {
+                    isValid = false;
+                    errorMessage += 'Please enter your email address.<br>';
+                } else if (!isValidEmail(email)) {
+                    isValid = false;
+                    errorMessage += 'Please enter a valid email address.<br>';
+                }
+                
+                if (!subject) {
+                    isValid = false;
+                    errorMessage += 'Please select a subject.<br>';
+                }
+                
+                if (!message) {
+                    isValid = false;
+                    errorMessage += 'Please enter your message.<br>';
+                } else if (message.length < 10) {
+                    isValid = false;
+                    errorMessage += 'Message must be at least 10 characters.<br>';
+                }
+                
+                if (!consent) {
+                    isValid = false;
+                    errorMessage += 'You must consent to data collection.<br>';
+                }
+                
+                if (!isValid) {
+                    contactError.innerHTML = errorMessage;
+                    contactError.style.display = 'block';
+                    return;
+                }
+                
+                // Simulate form submission
+                const submitBtn = contactForm.querySelector('button[type="submit"]');
+                const originalText = submitBtn.innerHTML;
+                
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+                submitBtn.disabled = true;
+                
+                setTimeout(() => {
+                    // Show success message
+                    contactSuccess.innerHTML = `
+                        <i class="fas fa-check-circle"></i>
+                        <div>
+                            <h4>Message Sent Successfully!</h4>
+                            <p>Thank you for contacting us. We'll respond to your inquiry within 24-48 hours.</p>
+                        </div>
+                    `;
+                    contactSuccess.style.display = 'flex';
+                    
+                    // Reset form
+                    contactForm.reset();
+                    
+                    // Reset button
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    
+                    // Scroll to success message
+                    contactSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }, 1500);
+            });
+
+            // Live Chat Button
+            const chatBtn = document.querySelector('.chat-btn');
+            if (chatBtn) {
+                chatBtn.addEventListener('click', function() {
+                    const chatModal = document.createElement('div');
+                    chatModal.className = 'chat-modal';
+                    chatModal.innerHTML = `
+                        <div class="chat-modal-content">
+                            <div class="chat-modal-header">
+                                <h3>Live Chat Support</h3>
+                                <button class="chat-modal-close">&times;</button>
+                            </div>
+                            <div class="chat-modal-body">
+                                <div class="chat-offline">
+                                    <i class="fas fa-comments"></i>
+                                    <h4>Chat Offline</h4>
+                                    <p>Our live chat is currently offline. Please contact us via email or phone during business hours.</p>
+                                    <p><strong>Hours:</strong> Mon-Fri, 9AM-6PM EST</p>
+                                    <div class="chat-actions">
+                                        <a href="mailto:support@careandshare.org" class="btn btn-primary">
+                                            <i class="fas fa-envelope"></i> Email Us
+                                        </a>
+                                        <a href="tel:+15551234567" class="btn btn-secondary">
+                                            <i class="fas fa-phone"></i> Call Us
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                    
+                    document.body.appendChild(chatModal);
+                    
+                    // Add styles
+                    const style = document.createElement('style');
+                    style.textContent = `
+                        .chat-modal {
+                            position: fixed;
+                            top: 0;
+                            left: 0;
+                            width: 100%;
+                            height: 100%;
+                            background: rgba(0,0,0,0.5);
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                            z-index: 2000;
+                            animation: fadeIn 0.3s ease;
+                        }
+                        .chat-modal-content {
+                            background: white;
+                            border-radius: 12px;
+                            width: 90%;
+                            max-width: 500px;
+                            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+                            animation: slideUp 0.3s ease;
+                        }
+                        .chat-modal-header {
+                            background: var(--primary-color);
+                            color: white;
+                            padding: 20px;
+                            border-radius: 12px 12px 0 0;
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                        }
+                        .chat-modal-header h3 {
+                            margin: 0;
+                            font-size: 1.3rem;
+                        }
+                        .chat-modal-close {
+                            background: none;
+                            border: none;
+                            color: white;
+                            font-size: 1.5rem;
+                            cursor: pointer;
+                            padding: 0;
+                            width: 30px;
+                            height: 30px;
+                            display: flex;
+                            align-items: center;
+                            justify-content: center;
+                        }
+                        .chat-modal-body {
+                            padding: 30px;
+                            text-align: center;
+                        }
+                        .chat-offline i {
+                            font-size: 3rem;
+                            color: var(--primary-color);
+                            margin-bottom: 20px;
+                        }
+                        .chat-offline h4 {
+                            margin-bottom: 10px;
+                            color: var(--text-dark);
+                        }
+                        .chat-offline p {
+                            color: var(--text-light);
+                            margin-bottom: 15px;
+                            line-height: 1.6;
+                        }
+                        .chat-actions {
+                            display: flex;
+                            gap: 15px;
+                            justify-content: center;
+                            margin-top: 25px;
+                        }
+                        @keyframes fadeIn {
+                            from { opacity: 0; }
+                            to { opacity: 1; }
+                        }
+                        @keyframes slideUp {
+                            from { transform: translateY(50px); opacity: 0; }
+                            to { transform: translateY(0); opacity: 1; }
+                        }
+                    `;
+                    document.head.appendChild(style);
+                    
+                    // Close modal
+                    const closeBtn = chatModal.querySelector('.chat-modal-close');
+                    closeBtn.addEventListener('click', () => {
+                        chatModal.remove();
+                        style.remove();
+                    });
+                    
+                    // Close on outside click
+                    chatModal.addEventListener('click', (e) => {
+                        if (e.target === chatModal) {
+                            chatModal.remove();
+                            style.remove();
+                        }
+                    });
+                });
+            }
+        }
+
+        function isValidEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+    </script>
+</body>
+</html>

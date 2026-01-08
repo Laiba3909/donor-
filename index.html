@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Care & Share | Donate with Trust. Share with Care.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <i class="fas fa-hands-helping"></i>
+                <span>Care & Share</span>
+            </div>
+            <div class="loader-spinner"></div>
+            <p>Loading trusted donation platform...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="index.html">
+                    <i class="fas fa-hands-helping"></i>
+                    <span>Care & Share</span>
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <div class="nav-menu">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="cases.html">Verified Cases</a></li>
+                    <li><a href="donate.html" class="donate-btn">Donate Now</a></li>
+                    <li><a href="dashboard.html" class="dashboard-link"><i class="fas fa-user"></i> Dashboard</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="trust-badge">
+                        <i class="fas fa-shield-check"></i>
+                        <span>100% Verified & Secure</span>
+                    </div>
+                    <h1 class="hero-title">Donate with Trust. <span class="highlight">Share with Care.</span></h1>
+                    <p class="hero-description">Your donations directly support verified financial aid cases with complete transparency and accountability. Every contribution makes a difference.</p>
+                    <div class="hero-buttons">
+                        <a href="donate.html" class="btn btn-primary">Donate Now <i class="fas fa-heart"></i></a>
+                        <a href="cases.html" class="btn btn-secondary">View Verified Cases</a>
+                    </div>
+                    <div class="trust-indicators">
+                        <div class="trust-item">
+                            <i class="fas fa-user-check"></i>
+                            <span>Identity Verified</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-file-invoice-dollar"></i>
+                            <span>Funds Tracked</span>
+                        </div>
+                        <div class="trust-item">
+                            <i class="fas fa-clipboard-check"></i>
+                            <span>Case Verified</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="https://images.pexels.com/photos/6646918/pexels-photo-6646918.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Volunteers helping community">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics">
+        <div class="container">
+            <div class="section-header">
+                <h2>Impact in Numbers</h2>
+                <p>Transparent tracking of every donation and its impact</p>
+            </div>
+            <div class="stats-container">
+                <div class="stat-card">
+                    <i class="fas fa-hand-holding-heart"></i>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="12540">0</h3>
+                        <p class="stat-label">Lives Impacted</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-check-circle"></i>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="856">0</h3>
+                        <p class="stat-label">Verified Cases</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users"></i>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="3245">0</h3>
+                        <p class="stat-label">Trusted Donors</p>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <div class="stat-content">
+                        <h3 class="stat-number" data-count="2450000">0</h3>
+                        <p class="stat-label">Funds Disbursed ($)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cases -->
+    <section class="featured-cases">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Verified Cases</h2>
+                <p>Urgent cases that need your immediate support</p>
+                <a href="cases.html" class="view-all">View All Cases <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="cases-grid">
+                <!-- Case cards will be loaded dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>How It Works</h2>
+                <p>Our transparent 4-step process ensures your donation reaches the right people</p>
+            </div>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <i class="fas fa-clipboard-list"></i>
+                    <h3>Case Submission</h3>
+                    <p>Individuals or NGOs submit financial aid requests with detailed documentation.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <i class="fas fa-user-check"></i>
+                    <h3>Verification</h3>
+                    <p>Our team verifies identity, need authenticity, and document validity.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <i class="fas fa-globe"></i>
+                    <h3>Publication</h3>
+                    <p>Verified cases are published with full transparency for donors to review.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <h3>Fund Transfer</h3>
+                    <p>Funds are transferred directly to beneficiaries with tracking updates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Donor Trust Stories</h2>
+                <p>Hear from donors who have made a difference</p>
+            </div>
+            <div class="testimonial-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"I was hesitant to donate online until I found Care & Share. The verification badges and regular updates gave me confidence. Seeing photos of the medical supplies purchased with my donation was heartwarming."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Sarah Johnson">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <span>Regular Donor since 2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"The transparency dashboard showing exactly where my money went eliminated all my doubts. I now donate monthly knowing every dollar is tracked and making a real impact."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/1181690/pexels-photo-1181690.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Michael Chen">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <span>Corporate Donor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"As someone who researches charities before donating, I appreciate Care & Share's detailed verification process. The case updates and impact reports show my contributions are truly helping."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.pexels.com/photos/712513/pexels-photo-712513.jpeg?auto=compress&cs=tinysrgb&w=400" alt="Priya Sharma">
+                            <div class="author-info">
+                                <h4>Priya Sharma</h4>
+                                <span>Verified Donor</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Make a Difference?</h2>
+                <p>Join thousands of trusted donors supporting verified cases with complete transparency</p>
+                <a href="donate.html" class="btn btn-primary btn-large">Start Donating Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-brand">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>Care & Share</span>
+                    </div>
+                    <p class="footer-description">A trusted donation platform connecting verified financial aid cases with compassionate donors through complete transparency.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="cases.html">Verified Cases</a></li>
+                        <li><a href="donate.html">Donate Now</a></li>
+                        <li><a href="dashboard.html">Donor Dashboard</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Transparency Report</a></li>
+                        <li><a href="#">Verification Process</a></li>
+                        <li><a href="#">Impact Stories</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Charity Street, Hope City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-HELP</li>
+                        <li><i class="fas fa-envelope"></i> support@careandshare.org</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Care & Share. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+                <div class="footer-certifications">
+                    <span class="cert-badge"><i class="fas fa-lock"></i> SSL Secured</span>
+                    <span class="cert-badge"><i class="fas fa-shield-alt"></i> GDPR Compliant</span>
+                    <span class="cert-badge"><i class="fas fa-heart"></i> Non-Profit</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Donation Success Modal -->
+    <div class="modal" id="donationModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Donation Successful!</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="success-animation">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <p>Thank you for your generous donation! Your contribution is now being processed.</p>
+                <p>You will receive a confirmation email with tracking details within 24 hours.</p>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" id="viewDashboardBtn">View Dashboard</button>
+                    <button class="btn btn-secondary modal-close">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
